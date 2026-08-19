@@ -1,0 +1,2205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>500 Reasons Why I Love You 💗</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            #ffffff55 0 3px,
+            transparent 4px
+        ),
+        radial-gradient(
+            circle at 80% 30%,
+            #ffffff55 0 3px,
+            transparent 4px
+        ),
+        #f59bb7;
+
+    background-size: 90px 90px;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   FLOATING DECORATIONS
+========================================= */
+
+.bow,
+.heart,
+.star {
+    position: fixed;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.bow {
+    font-size: 35px;
+    opacity: .7;
+    animation: floating 4s ease-in-out infinite;
+}
+
+.bow1 {
+    top: 5%;
+    left: 5%;
+}
+
+.bow2 {
+    top: 18%;
+    right: 5%;
+    animation-delay: 1s;
+}
+
+.bow3 {
+    top: 50%;
+    left: 2%;
+    font-size: 28px;
+    animation-delay: 2s;
+}
+
+.bow4 {
+    top: 70%;
+    right: 4%;
+    animation-delay: 1.5s;
+}
+
+.bow5 {
+    bottom: 8%;
+    left: 8%;
+    font-size: 28px;
+    animation-delay: 2.5s;
+}
+
+.heart {
+    color: #ff5d8c;
+    font-size: 25px;
+    opacity: .65;
+    animation: floating 5s ease-in-out infinite;
+}
+
+.heart1 {
+    top: 12%;
+    left: 18%;
+}
+
+.heart2 {
+    top: 35%;
+    right: 15%;
+    animation-delay: 1s;
+}
+
+.heart3 {
+    top: 65%;
+    left: 10%;
+    animation-delay: 2s;
+}
+
+.heart4 {
+    bottom: 10%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+.star {
+    color: white;
+    font-size: 22px;
+    opacity: .8;
+    animation: sparkle 2s infinite;
+}
+
+.star1 {
+    top: 10%;
+    left: 35%;
+}
+
+.star2 {
+    top: 28%;
+    right: 8%;
+    animation-delay: .5s;
+}
+
+.star3 {
+    top: 60%;
+    right: 30%;
+    animation-delay: 1s;
+}
+
+.star4 {
+    bottom: 15%;
+    left: 35%;
+    animation-delay: 1.5s;
+}
+
+@keyframes floating {
+
+    0%,100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(5deg);
+    }
+}
+
+@keyframes sparkle {
+
+    0%,100% {
+        opacity: .3;
+        transform: scale(.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+
+/* =========================================
+   LONG LETTER STAGE
+========================================= */
+
+#longLetterStage {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 35px 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    z-index: 2;
+
+    transition:
+        opacity .7s,
+        transform .7s;
+}
+
+#longLetterStage.hide {
+
+    opacity: 0;
+
+    transform: translateY(-50px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   LONG PAPER
+========================================= */
+
+.long-paper {
+
+    width: min(700px, 94vw);
+
+    min-height: calc(100vh - 70px);
+
+    background:
+        linear-gradient(
+            #fffffff7,
+            #fffafcfa
+        );
+
+    border-radius: 4px;
+
+    padding: 45px 55px 65px;
+
+    box-shadow:
+        0 10px 35px #50142840;
+
+    position: relative;
+}
+
+.long-paper::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid #f4b6c8;
+
+    pointer-events: none;
+}
+
+.paper-bow {
+
+    text-align: center;
+
+    font-size: 32px;
+}
+
+.long-paper h1 {
+
+    text-align: center;
+
+    color: #df5c84;
+
+    font-size: clamp(28px, 6vw, 45px);
+
+    margin: 5px 0 8px;
+
+    font-weight: normal;
+}
+
+.subtitle {
+
+    text-align: center;
+
+    color: #a85b72;
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+}
+
+.divider {
+
+    text-align: center;
+
+    color: #ef7a9d;
+
+    margin: 25px 0;
+
+    letter-spacing: 8px;
+}
+
+
+/* =========================================
+   PAGE COUNTER
+========================================= */
+
+.page-counter {
+
+    text-align: center;
+
+    color: #d85c82;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   REASONS
+========================================= */
+
+.reasons {
+
+    color: #3e3e3e;
+
+    font-size: 16px;
+
+    line-height: 1.65;
+}
+
+.reason {
+
+    margin-bottom: 12px;
+
+    padding-left: 5px;
+
+    transition: .2s;
+}
+
+.reason:hover {
+
+    transform: translateX(4px);
+
+    color: #d8577f;
+}
+
+
+/* =========================================
+   BOTTOM MESSAGE
+========================================= */
+
+.finish {
+
+    text-align: center;
+
+    margin-top: 55px;
+
+    padding-top: 30px;
+
+    border-top: 1px dashed #e99bb2;
+}
+
+.finish-title {
+
+    color: #df5c84;
+
+    font-size: 22px;
+
+    margin-bottom: 15px;
+}
+
+.finish-text {
+
+    color: #a4526d;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.continue-btn,
+.next-btn {
+
+    border: 0;
+
+    background: #ef7198;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.continue-btn {
+
+    font-size: 16px;
+
+    padding: 13px 28px;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 5px 12px #dc50784d;
+}
+
+.continue-btn:hover,
+.next-btn:hover {
+
+    transform: scale(1.07);
+
+    background: #e85d88;
+}
+
+
+/* =========================================
+   ENVELOPE STAGE
+========================================= */
+
+#envelopeStage {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: scale(.95);
+
+    transition:
+        opacity .8s,
+        transform .8s;
+
+    z-index: 10;
+}
+
+#envelopeStage.show {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+}
+
+.container {
+
+    position: relative;
+
+    width: 650px;
+
+    height: 700px;
+}
+
+
+/* =========================================
+   500 × 500 LETTER STACK
+========================================= */
+
+.letter {
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    left: 75px;
+
+    top: 300px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    z-index: 10;
+
+    transition:
+        top 1s,
+        opacity .4s;
+}
+
+.stack {
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    background: #fff9fc;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 5px 15px #0000001f;
+}
+
+.stack.one {
+
+    transform:
+        rotate(2deg)
+        translate(8px,8px);
+
+    z-index: 1;
+}
+
+.stack.two {
+
+    transform:
+        rotate(-1.5deg)
+        translate(-7px,5px);
+
+    z-index: 2;
+}
+
+.stack.three {
+
+    transform:
+        rotate(1deg)
+        translate(4px,3px);
+
+    z-index: 3;
+}
+
+
+/* =========================================
+   MAIN ENVELOPE LETTER
+========================================= */
+
+.page {
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+
+    padding: 45px;
+
+    background: #fffdfd;
+
+    border: 2px solid #ffd1df;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 22px #0000002e;
+
+    z-index: 5;
+
+    transition:
+        transform .7s,
+        opacity .5s;
+}
+
+.page::before {
+
+    content: "🎀";
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 30px;
+}
+
+.page h2 {
+
+    margin-top: 35px;
+
+    text-align: center;
+
+    color: #ed5d87;
+
+    font-size: 30px;
+}
+
+.page p {
+
+    text-align: center;
+
+    color: #555;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PAGE FLIP
+========================================= */
+
+.page.turning {
+
+    transform:
+        translateX(250px)
+        rotateY(180deg);
+
+    opacity: 0;
+}
+
+.next-btn {
+    position: sticky;
+    float: right;
+
+    margin-top: 20px;
+
+    right: auto;
+    bottom: auto;
+
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #ff82a6;
+    color: white;
+
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px #00000020;
+
+    transition: .2s;
+}
+
+/* =========================================
+   ENVELOPE
+========================================= */
+
+.envelope {
+
+    position: absolute;
+
+    width: 560px;
+
+    height: 350px;
+
+    left: 45px;
+
+    top: 350px;
+
+    background: #ff82a6;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 12px 30px #0003;
+
+    z-index: 3;
+
+    transition:
+        transform .25s;
+}
+
+.envelope:hover {
+
+    transform: scale(1.02);
+}
+
+.envelope::before {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 0;
+
+    border-left:
+        280px solid transparent;
+
+    border-right:
+        280px solid transparent;
+
+    border-bottom:
+        200px solid #ff6591;
+
+    z-index: 4;
+}
+
+.flap {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 0;
+
+    border-left:
+        280px solid transparent;
+
+    border-right:
+        280px solid transparent;
+
+    border-top:
+        200px solid #ffabc1;
+
+    transform-origin: top;
+
+    transition:
+        transform .6s;
+
+    z-index: 6;
+}
+
+.envelope::after {
+
+    content: "♡";
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 85px;
+
+    transform:
+        translateX(-50%);
+
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #ff9db8;
+
+    color: white;
+
+    font-size: 38px;
+
+    z-index: 7;
+
+    box-shadow:
+        0 4px 10px #00000026;
+}
+
+
+/* =========================================
+   ENVELOPE OPEN
+========================================= */
+
+.open .flap {
+
+    transform: rotateX(180deg);
+
+    z-index: 1;
+}
+
+.open .letter {
+
+    top: 40px;
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.letter.returning {
+
+    top: 370px;
+
+    opacity: 0;
+}
+
+.hint {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: #d94f7d;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   HELLO KITTY ENDING
+========================================= */
+
+#helloKittyEnding {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff5f8,
+            #ffd4e2 45%,
+            #f59bb7
+        );
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: scale(.7);
+
+    transition:
+        opacity 1s,
+        transform 1s;
+
+    z-index: 50;
+}
+
+#helloKittyEnding.show {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+}
+
+
+/* =========================================
+   HELLO KITTY IMAGE
+========================================= */
+
+.kitty-image {
+
+    width: min(270px, 70vw);
+
+    height: auto;
+
+    display: block;
+
+    filter:
+        drop-shadow(
+            0 12px 12px #be466e33
+        );
+
+    animation:
+        kittyBounce 2s ease-in-out infinite;
+}
+
+@keyframes kittyBounce {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+#helloKittyEnding h2 {
+
+    color: #df5c84;
+
+    font-size: 32px;
+
+    margin:
+        20px 0 10px;
+}
+
+#helloKittyEnding p {
+
+    color: #a4526d;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    max-width: 520px;
+}
+
+.kitty-hearts {
+
+    color: #ed7197;
+
+    font-size: 25px;
+
+    margin-top: 20px;
+
+    animation:
+        heartsFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes heartsFloat {
+
+    0%,100% {
+        transform: translateY(0);
+        opacity: .7;
+    }
+
+    50% {
+        transform: translateY(-8px);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================
+   IMAGE TEST
+========================================= */
+
+#imageTest {
+
+    position: fixed;
+
+    top: 10px;
+
+    left: 10px;
+
+    width: 150px;
+
+    height: auto;
+
+    display: none;
+
+    z-index: 9999;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .long-paper {
+
+        padding:
+            35px 30px 50px;
+    }
+
+    .reasons {
+
+        font-size: 15px;
+    }
+
+    .container {
+
+        transform: scale(.65);
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- FLOATING DECORATIONS -->
+
+<div class="bow bow1">🎀</div>
+<div class="bow bow2">🎀</div>
+<div class="bow bow3">🎀</div>
+<div class="bow bow4">🎀</div>
+<div class="bow bow5">🎀</div>
+
+<div class="heart heart1">♥</div>
+<div class="heart heart2">♡</div>
+<div class="heart heart3">♥</div>
+<div class="heart heart4">♡</div>
+
+<div class="star star1">✦</div>
+<div class="star star2">✧</div>
+<div class="star star3">✦</div>
+<div class="star star4">✧</div>
+
+
+<!-- IMAGE TEST -->
+
+<img
+    id="imageTest"
+    src="./hello-kitty.png.png"
+    alt="Hello Kitty test image"
+>
+
+
+<!-- STAGE 1 -->
+
+<section id="longLetterStage">
+
+    <div class="long-paper">
+
+        <div class="paper-bow">
+            🎀
+        </div>
+
+        <h1>
+            500 Reasons Why I Love You
+        </h1>
+
+        <div class="subtitle">
+            A little list of all the things I love about you ♡
+        </div>
+
+        <div class="divider">
+            ─── ♡ 🎀 ♡ ───
+        </div>
+
+        <div
+            class="page-counter"
+            id="pageCounter"
+        ></div>
+
+        <div
+            class="reasons"
+            id="reasonsContainer"
+        ></div>
+
+        <div
+            class="finish"
+            id="finish"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- STAGE 2 -->
+
+<section id="envelopeStage">
+
+    <div class="container">
+
+        <div
+            class="letter"
+            id="letter"
+        >
+
+            <div class="stack one"></div>
+            <div class="stack two"></div>
+            <div class="stack three"></div>
+
+<div
+    class="page"
+    id="page"
+>
+
+    <h2 id="title">
+        HI MIKAY 💗
+    </h2>
+
+    <p id="message"></p>
+
+    <button
+        class="next-btn"
+        onclick="nextPage(event)"
+    >
+        Next →
+    </button>
+
+</div>
+
+        </div>
+
+
+        <div
+            class="envelope"
+            onclick="openEnvelope()"
+        >
+
+            <div class="flap"></div>
+
+        </div>
+
+
+        <div
+            class="hint"
+            id="hint"
+        >
+            Click the envelope 💌
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL HELLO KITTY SCREEN -->
+
+<div id="helloKittyEnding">
+
+    <img
+        class="kitty-image"
+        src="./hello-kitty.png.png"
+        alt="Hello Kitty holding a heart"
+        onerror="this.alt='Hello Kitty image could not be loaded';"
+    >
+
+    <h2>
+        One Last Thing... 💗
+    </h2>
+
+    <p>
+
+        I hope you liked this little letter. ♡
+
+        <br><br>
+
+        And if 500 reasons weren't enough...
+
+        <br>
+
+        maybe I'll just have to write
+        500 more. 🎀
+
+    </p>
+
+    <div class="kitty-hearts">
+        ♡　♥　♡　♥　♡
+    </div>
+
+</div>
+
+
+<script>
+
+
+/* =========================================
+   IMAGE CHECK
+========================================= */
+
+const imageTest =
+    document.getElementById("imageTest");
+
+imageTest.onload = function () {
+
+    console.log(
+        "SUCCESS: hello-kitty.png.png was found!"
+    );
+
+};
+
+imageTest.onerror = function () {
+
+    console.error(
+        "ERROR: hello-kitty.png.png could not be found."
+    );
+
+    alert(
+        "The HTML cannot find hello-kitty.png.png. " +
+        "Check that the image is in the SAME folder as this HTML file."
+    );
+
+};
+
+
+/* =========================================
+   500 REASONS
+========================================= */
+
+/*
+   YOUR 500 REASONS GO HERE.
+   I have not changed them.
+*/
+
+const reasons = [
+
+"I love your smile kase somehow nagagawa niya yung ordinary moment maging special. eme",
+"I love your laugh because hearing it always makes me want to smile too, parang nakakahawa yung tawa mo.",
+"I love the way you talk because even simple conversations become interesting kapag ikaw yung kausap.",
+"I love your personality because there are so many little things about you that make you unique. (ikaw na yan boss e)",
+"I love how kind you can be, especially toward sa mga taong who genuinely need someone to care.",
+"I love how you can make me comfortable enough to be myself around you, hays ikaw na yan e.",
+"I love your personality, that's one of the reasons you're unique e.",
+"I love your sense of humor because you somehow know how to make conversations more fun, parang typo? saltik ata yon.",
+"I love how you remember little details because it shows na you actually pay attention.",
+"I love how talking to you can make a boring day feel much better, kahit simpleng usap lang.",
+"I love your voice, men I could listen to you talk about random things for a long time nang hindi ako nabobored.",
+"I love how you get excited when you're talking about something you really enjoy, halatang gusto mo talaga yung topic.",
+"I love how you have your own opinions instead of simply following everyone else, may sarili kang isip e.",
+"I love how you can be serious when something matters and playful kapag okay na magloko, pano po yon? HAHAHAH",
+"I love how you make conversations feel natural instead of forced, parang ang dali lang kausap ka.",
+"I love how you can make me forget about whatever was bothering me for a while, kahit saglit lang.",
+"I love how you can make me look forward to checking my messages, ikaw ah papansin ka masyado jk.",
+"I love how you make me curious about the things you like and care about, ano fav number mo sa fan? HAHAHAHA",
+"I love how every conversation with you can somehow become a memory, kahit random topic lang minsan.",
+"I love how you can make me laugh even when I wasn't really in the mood to smile, ewan ko sayo.",
+"I love how you make ordinary moments feel worth remembering, kahit wala namang special na nangyari.",
+"I love how you make me feel like my thoughts are actually worth listening to, parang importante rin pala sinasabi ko.",
+"I love how you can be thoughtful without making a big deal about it, lowkey ka lang e.",
+"I love how you can make me feel comfortable even when I don't know what to say, parang hindi awkward.",
+"I love how you have a softer side that not everyone gets to see, sample nga ng soft side men.",
+"I love how you can be silly without being afraid of looking silly, wala ka talagang hiya minsan HAHAHA.",
+"I love how you can turn random conversations into something na matatandaan ko.",
+"I love how you have your own way of expressing yourself, iba ka talaga magsalita e.",
+"I love how you can surprise me with the things you say or do, tulo la-.",
+"I love how you can make me smile just by being yourself, wala ka ngang ginagawa e.",
+"I love how you don't need to be perfect for me to appreciate you, ikaw pa rin yan kahit may saltik.",
+"I love how your imperfections are simply parts of what makes you who you are, kasama na yung saltik mo.",
+"I love how you can make me feel less alone without even realizing you're doing it, parang sapat na yung nandyan ka.",
+"I love how you can make me want to become a better version of myself, nakakagana tuloy mag-improve.",
+"I love how you make me appreciate little things I normally wouldn't notice, dahil sayo napapansin ko na rin.",
+"I love how you make me want to hear about how your day went, kahit random kwento lang yan.",
+"I love how you can make a simple “hello” feel meaningful, parang may something agad.",
+"I love how you have a way of making people feel noticed, napapansin mo talaga yung little things.",
+"I love how you can be caring even when you're joking around, may care pa rin kahit puro asar.",
+"I love how you have your own little ways of showing that you care, minsan subtle pero halata.",
+"I love how you can make me wonder what you're thinking, minsan gusto ko tuloy malaman ano nasa isip mo.",
+"I love how you can make me excited about having another conversation with you, parang gusto ko pa ng isa.",
+"I love how you can make me forget to check the time when we're talking, sheeeesh.",
+"I love how you make even random topics feel worth discussing, kahit nonsense minsan napag-uusapan natin.",
+"I love how being around you can simply make the day feel better, parang gumagaan kahit papaano.",
+"I love how you make me smile when I see your name, automatic yan e.",
+"I love how your messages can instantly get my attention, isang notif lang alam ko na agad.",
+"I love how I sometimes catch myself thinking about something you said earlier, bigla ko na lang naaalala.",
+"I love how your little jokes can stay in my head long after the conversation ends, minsan nakakainis kasi naaalala ko pa.",
+"I love how you can make me laugh at things I normally wouldn't find funny, kasalanan mo yan.",
+"I love how you have a way of making conversations feel like they have their own personality, iba talaga pag ikaw kausap.",
+"I love how you can be random one moment and surprisingly thoughtful the next, paano nagagawa yon?",
+"I love how you can make me feel comfortable enough to share random thoughts, kahit kung ano-ano sinasabi ko.",
+"I love how you don't always need a serious conversation for the moment to matter, kahit kalokohan lang okay na.",
+"I love how simply knowing you're there can make a difference in my day, kahit wala kang gawin.",
+"I love how you have your own interests and things you're passionate about, may sarili kang mga trip e.",
+"I love how your excitement makes me excited too when you talk about something you enjoy, nakakahawa yung energy mo.",
+"I love how you can teach me things without even realizing you're teaching me, minsan di mo alam may natututunan ako.",
+"I love how you make me want to learn more about the things that matter to you, gusto ko rin malaman bakit gusto mo yun.",
+"I love how you have stories that only you could tell the way you do. pass sa iba dito tayo sayo HAHAHA",
+"I love how you can make even a small story sound interesting, kahit simpleng kwento lang.",
+"I love how you can make me wonder what new things I'll discover about you, may bago pa bang saltik dyan?",
+"I love how there's always another little detail about you worth appreciating, kahit maliit napapansin ko.",
+"I love how you aren't exactly like everyone else, iba ka talaga e.",
+"I love how your individuality is one of the things that makes you special, may sarili kang dating.",
+"I love how you have your own way of looking at things, minsan iba perspective mo pero gets ko.",
+"I love how you can disagree with me without making everything uncomfortable, pwede pa rin tayo mag-usap nang maayos.",
+"I love how you can challenge the way I think sometimes, napapaisip mo rin ako e.",
+"I love how talking to you can sometimes make me see things differently, may bagong perspective tuloy.",
+"I love how you know when something should be taken seriously, marunong ka rin pala HAHAHA.",
+"I love how you know when it's okay to just have fun, at alam mo rin kailan pwede magloko.",
+"I love how you can balance your serious side with your playful side, pano po yon? HAHAHAHA.",
+"I love how you can make me laugh during moments when I least expect it, bigla ka na lang may sasabihin.",
+"I love how your personality has so many different sides to appreciate, parang ang dami ko pang madi-discover.",
+"I love how you care about the people who matter to you, halata naman sa actions mo.",
+"I love how you remember people who have been important in your life, hindi mo basta nakakalimutan.",
+"I love how you can show appreciation without needing a huge gesture, simpleng bagay lang pero ramdam.",
+"I love how you can make someone feel important through simple actions, hindi kailangan bongga.",
+"I love how you notice when something seems different, mapapansin mo talaga agad.",
+"I love how you can tell when someone isn't completely okay, parang alam mong may something.",
+"I love how you don't always need words to show that you care, minsan actions lang sapat na.",
+"I love how you can be supportive when someone needs encouragement, nandyan ka kapag kailangan.",
+"I love how you can make people feel like they aren't facing everything alone, parang may kasama sila.",
+"I love how your kindness can appear in unexpected moments, bigla na lang lumalabas.",
+"I love how you can make people feel welcome, parang comfortable agad sila sayo.",
+"I love how you can be thoughtful without expecting something in return, ginagawa mo lang kasi gusto mo.",
+"I love how you can make someone's day better with something as simple as a message, simpleng chat lang pero nakakagaan.",
+"I love how you can remember small things that other people might forget. lalo na'ko HAHAHA",
+"I love how you have a heart that cares more than you sometimes show, kahit hindi mo laging pinapakita.",
+"I love how you can make people feel comfortable enough to be themselves, parang walang kailangan i-pretend.",
+"I love how you can appreciate the people around you, napapansin mo yung effort nila.",
+"I love how you have qualities that make people want to keep you in their lives, may something sayo e.",
+"I love how you can make someone feel heard when they're talking, parang talagang nakikinig ka.",
+"I love how caring about you feels natural rather than something I have to force, hindi ko kailangang pilitin.",
+"I love how you make me want to keep improving myself, nakakainspire ka kahit di mo alam.",
+"I love how knowing you has taught me to appreciate people differently, may mga bagay akong mas napapansin ngayon.",
+"I love how you remind me that small moments can mean a lot, hindi naman kailangan laging big moment.",
+"I love how you can motivate me without even knowing you're doing it, unaware ka pa HAHAHA.",
+"I love how you make me want to become someone you can be proud of, gusto ko rin maging better.",
+"I love how you make me think about the kind of person I want to become, napapaisip tuloy ako.",
+"I love how you inspire me simply by being yourself, wala ka namang ginagawa pero somehow nakaka-inspire.",
+"I love how you make me appreciate having someone meaningful in my life, importante pala yung may ganon.",
+"I love how knowing you has given me memories I wouldn't have otherwise, may mga moments na dahil sayo.",
+"I love how you can make one good moment worth an entire day, isang moment lang okay na buong araw.",
+"I love how you make me want to remember the little things, kasi minsan yun pa yung pinaka-natatandaan.",
+"I love how you have shown me that someone doesn't need to do something huge to matter, kahit simple lang malaking bagay na.",
+"I love how you make me appreciate conversations more, kahit random usapan lang may meaning.",
+"I love how you make me value honesty, mas okay yung totoong sinasabi mo.",
+"I love how you make me understand the importance of patience, kahit minsan wala ka non HAHAHA.",
+"I love how you make me realize that caring can be shown in many different ways, hindi lang sa words.",
+"I love how you've become someone whose thoughts genuinely matter to me, gusto ko talaga malaman opinion mo.",
+"I love how meeting you changed the way I see certain moments, may mga bagay na iba na ngayon.",
+"I love how you can make me laugh with something completely unexpected, bigla ka na lang talaga.",
+"I love how you can turn a normal conversation into something ridiculous, somehow nagiging kalokohan.",
+"I love how your jokes sometimes catch me off guard. nice joke wag na uulit HAHAHAHAH",
+"I love how your reactions can be funnier than the actual situation, minsan ikaw pa yung mas nakakatawa.",
+"I love how you have moments where you don't even realize how funny you are. TULO LAWAY YARN",
+"I love how you can make me smile without even trying, natural lang sayo.",
+"I love how your humor makes conversations feel less boring, kahit wala tayong mapag-usapan.",
+"I love how you can make awkward moments easier, parang nawawala yung awkwardness.",
+"I love how you can turn silence into something comfortable, hindi kailangang magsalita lagi.",
+"I love how you can make random moments memorable, kahit wala namang plano.",
+"I love how your funny side makes it easy to enjoy being around you, ang hirap mabored sayo.",
+"I love how you can joke around without everything having to be serious, marunong ka ring mag-enjoy.",
+"I love you, ay mali. I love how you can make me laugh at the smallest things.",
+"I love how your personality makes ordinary conversations unpredictable, hindi ko alam saan mapupunta usapan.",
+"I love how you can make me smile even when I'm tired, somehow nagagawa mo pa rin.",
+"I love how you can make a bad mood disappear for a little while, kahit saglit gumagaan.",
+"I love how you make me forget about stress when we're having fun, parang wala munang problema.",
+"I love how you make conversations something I actually look forward to, inaabangan ko talaga minsan.",
+"I love how you make being myself feel easy, hindi ko kailangang magpanggap.",
+"I love how you don't need to change yourself to be worth appreciating, okay ka na as you are.",
+"I love how you have qualities that make you stand out naturally, hindi mo kailangan pilitin.",
+"I love how your personality isn't something I could describe with only one word, ang dami mong sides e.",
+"I love how you have both strengths and weaknesses, just like everyone else, hindi naman kailangan perfect.",
+"I love how you keep becoming more interesting the more I get to know you, parang may bago lagi.",
+"I love how you can surprise me even after I've gotten used to your personality, may plot twist pa rin.",
+"I love how there are still things about you I haven't discovered, marami pa pala.",
+"I love how knowing you feels like slowly learning someone's story, paunti-unti kong nakikilala yung ikaw.",
+"I love how every new thing I learn about you gives me another reason to appreciate you, may dagdag lagi.",
+"I love how you're someone I genuinely want to understand better, gusto ko pang makilala ka.",
+"I love how your presence can make a normal day feel different, parang may dagdag sa araw.",
+"I love how I notice when you're around, automatic napapansin kita.",
+"I love how your absence can make me realize how much I enjoy having you there, dun ko napapansin lalo.",
+"I love how even short conversations can stay in my mind, kahit saglit lang.",
+"I love how you can make me excited to tell someone something, minsan ikaw agad naiisip ko.",
+"I love how you can make me want to share random thoughts with you, kahit nonsense pa yan.",
+"I love how I sometimes think, “sabihin ko sa kanya 'to”.",
+"I love how you have become someone I naturally want to talk to, parang automatic na.",
+"I love how your presence feels familiar in the best way, comfortable lang.",
+"I love how you can make me feel comfortable without needing to say much, kahit tahimik okay lang.",
+"I love how talking to you never feels like I'm talking to just anyone, iba talaga pag ikaw.",
+"I love how certain things can remind me of you, random stuff na lang biglang ikaw naaalala ko.",
+"I love how you can make a simple notification feel exciting, isang notif lang pero sheesh.",
+"I love how I appreciate hearing from you even when we only talk about random things, kahit walang sense usapan.",
+"I love how you make me want to stay in the conversation a little longer, parang ayaw ko pa matapos.",
+"I love how even a short conversation can leave me smiling afterward, kahit saglit lang happy na.",
+"I love how you can make me enjoy moments I would normally overlook, napapansin ko na rin ngayon.",
+"I love how you have dreams and things you want to accomplish, may mga gusto kang maabot.",
+"I love how you have goals that belong to you, sariling goals mo talaga.",
+"I love how I want to see you succeed at the things you care about, gusto kong makita kang magtagumpay.",
+"I love how your determination can be inspiring, lalo na kapag gusto mo talaga.",
+"I love how you keep trying even when something isn't easy, hindi ka agad sumusuko.",
+"I love how your progress matters because I genuinely care about you, gusto ko makita yung progress mo.",
+"I love how I can be happy when something good happens to you, parang happy rin ako para sayo.",
+"I love how your achievements can make me proud even from the sidelines, proud ako kahit nanonood lang.",
+"I love how I want to support the things that make you happy, basta masaya ka dun.",
+"I love how your future is something I genuinely hope becomes amazing, sana maging maganda talaga future mo.",
+"I love how I want to see what kind of person you'll become, curious ako kung saan ka mapupunta.",
+"I love how you make me believe that good things are worth working toward, kahit matagal worth it pa rin.",
+"I love how you can make me want to work harder on my own goals too, nahahawa ako sayo.",
+"I love how seeing you try can motivate me to try harder, parang kailangan ko rin gumalaw.",
+"I love how your determination is something I genuinely admire, solid yung determination mo.",
+"I love how I want to celebrate your small victories as much as the big ones, kahit maliit na achievement deserve pa rin.",
+"I love how your happiness is something I genuinely care about, gusto ko masaya ka.",
+"I love how you don't make me feel weird for having random thoughts, kahit ang random minsan sinasabi ko.",
+"I love how you can understand what I mean even when I don't explain it perfectly, somehow gets mo pa rin.",
+"I love how you make honesty feel easier, parang okay lang magsabi ng totoo.",
+"I love how I don't feel like I have to act like someone else around you, ikaw lang din kausap ko.",
+"I love how I can show you different sides of myself, hindi lang isang version ko.",
+"I love how being comfortable with you feels natural, hindi pinipilit.",
+"I love how your reactions can sometimes tell me more than your words, kita agad sa reaction mo.",
+"I love how your smile can appear when you least expect it, bigla na lang.",
+"I love how your laugh has its own personality. ba is liw",
+"I love how you have tiny habits that make you recognizable, kahit maliit na bagay alam kong ikaw yan.",
+"I love how you can be adorable without trying to be, wala ka namang effort pero ayan.",
+"I love how you have moments where you don't realize how cute you are, di mo lang talaga napapansin.",
+"I love how your reactions can make simple situations more entertaining, minsan reaction mo pa yung highlight.",
+"I love how your little mannerisms are part of what makes you memorable. kabisado kita literal HAHAHAHHA",
+"I love how there are tiny things about you that only someone who pays attention would notice, napapansin ko talaga.",
+"I love how those tiny things make me appreciate you even more, maliit lang pero importante.",
+"I love how genuine you can be, walang arte minsan.",
+"I love how your natural personality is already enough. may saltik agad e",
+"I love how those little details make you feel like you, yung mga bagay na very ikaw.",
+"I love how you notice when I put effort into something, napapansin mo rin pala.",
+"I love how your words can mean more to me than you probably realize, di mo siguro alam minsan.",
+"I love how you can make me feel like my effort matters, parang worth it yung effort.",
+"I love how you can make me want to keep going, nakakagana dahil sayo.",
+"I love how your appreciation feels genuine, ramdam ko kapag sincere ka.",
+"I love how your words can sometimes stay with me for days, minsan ilang araw ko pa naaalala.",
+"I love how I can appreciate the little things you do, kahit simpleng bagay.",
+"I love how you make kindness feel natural, parang normal lang sayo tumulong.",
+"I love how remembering certain moments can instantly make me smile, may memories talaga na automatic happy.",
+"I love how you've become part of some of my favorite memories, kasama ka sa mga yun.",
+"I love how I genuinely value the moments I've had with you, importante talaga sakin yung moments natin.",
+"I love how you can make waiting for a conversation feel worth it, kahit matagal minsan.",
+"I love how I look forward to the next random conversation, ano na namang pag-uusapan natin.",
+"I love how I wonder what funny thing you'll say next, ano na namang saltik lalabas.",
+"I love how I wonder what new things I'll learn about you, may bago pa ba?",
+"I love how I want to experience more simple moments with you, kahit simple lang okay na.",
+"I love how you make me excited about moments that haven't happened yet, may inaabangan tuloy ako.",
+"I love how talking to you can give my mind a break, pahinga rin utak ko sayo.",
+"I love how you can make difficult days feel a little lighter, kahit konti lang.",
+"I love how you can make me feel calm when things are stressful, somehow nakakarelax ka kausap.",
+"I love how you can make me laugh when I need it most, sakto lagi minsan.",
+"I love how you can make me feel like things will eventually be okay, parang magiging okay din.",
+"I love how you can give me something positive to focus on, may something good akong iniisip.",
+"I love how you have a personality that I never get completely tired of, hindi nakakasawa kausap.",
+"I love how conversations with you don't always follow a predictable path, kung saan-saan napupunta.",
+"I love how you can surprise me with random topics, biglang ibang topic na.",
+"I love how you can turn one small thought into an entire conversation, isang tanong naging 30 minutes.",
+"I love how you can make me want to keep asking questions, gusto ko pang malaman.",
+"I love how learning about you never feels boring, interesting ka talaga kilalanin.",
+"I love how you have different moods and sides that make you interesting, iba-iba ka depende sa moment.",
+"I love how you can be quiet sometimes and energetic at others, depende talaga sa mood.",
+"I love how your personality has depth beyond what people see at first, hindi ka lang kung ano yung unang nakikita.",
+"I love how you can admit when something bothers you, marunong ka ring magsabi.",
+"I love how you have your own ways of dealing with challenges, may sarili kang paraan.",
+"I love how your struggles don't define everything about you, hindi lang yun yung pagkatao mo.",
+"I love how you can learn from mistakes, may natututunan ka rin.",
+"I love how you can grow from experiences, habang tumatagal mas marami kang natututunan.",
+"I love how your strength isn't something you always have to show off, hindi mo kailangan ipakita lagi.",
+"I love how being genuine is more important to you than always looking perfect, mas gusto mo maging totoo.",
+"I love how you can admit when you don't know something, okay lang sayo sabihin na di mo alam.",
+"I love how you can ask for help when you need it, hindi mo pinipilit mag-isa.",
+"I love how you can care deeply even when you don't always show it, alam kong may care ka kahit lowkey.",
+"I love how your softer moments make you feel even more real, mas nakikita yung totoong ikaw.",
+"I love how you are a real person with a real story that I want to understand, gusto ko pang malaman yung story mo.",
+"I love how you make me appreciate conversations that don't have a purpose, minsan wala lang talaga tayong agenda.",
+"I love how sometimes we can just talk about absolutely nothing, puro kalokohan lang.",
+"I love how I sometimes wish you were there for funny moments, gusto ko sana kasama ka sa mga ganon.",
+"I love how I want to hear your opinion about things, importante sakin perspective mo.",
+"I love how your perspective matters to me, gusto ko malaman kung ano tingin mo.",
+"I love how I genuinely care about what you think, hindi lang ako nagtatanong for the sake of it.",
+"I love how I enjoy hearing your side of a story, mas gusto ko marinig version mo.",
+"I love how I want to understand your feelings instead of simply assuming them.",
+"I love how you make me appreciate trust, malaking bagay pala yun.",
+"I love how you make me appreciate effort, kahit maliit na effort napapansin ko.",
+"I love how you make me appreciate patience, kahit minsan ambilis maubos patience mo HAHAHA.",
+"I love how I can still find new reasons to appreciate you, kahit ang dami na may nadadagdag pa.",
+"I love how your smile can change the mood of a moment, isang smile lang iba na agad.",
+"I love how your laugh makes happy moments even better, mas masaya pag tumatawa ka.",
+"I love how your voice can make conversations feel more personal, iba yung feeling kapag ikaw yung nagsasalita.",
+"I love how your expressions can say things without words, minsan alam ko na agad.",
+"I love your curiosity about random things, bigla ka na lang may tanong.",
+"I love your reactions when something goes exactly the way you wanted, kita agad yung saya mo.",
+"I love your way of explaining things you're interested in, halatang enjoy na enjoy ka magkwento.",
+"I love your little expressions that sometimes say everything without words, minsan expression mo pa sapat na.",
+"I love your random questions, minsan napapaisip din ako.",
+"I love your way of getting distracted while telling a story. Sa mga vm mo HAHAHAHAHA",
+"I love your playful side when you don't take things too seriously, pag nagloko ka talaga.",
+"I love your unique way of looking at things, iba yung perspective mo.",
+"I love when you get curious about something and start asking questions, tuloy-tuloy na yan.",
+"I love when you tell me about something that caught your attention, gusto ko rin malaman bakit interesting sayo.",
+"I love when you remember a random detail from an old conversation or event, like tanda mo pa yon?",
+"I love when you can't stop laughing at something, cheese powder HAHAHAHA",
+"I love when you try to explain something and end up making it funnier, mas nagiging funny tuloy.",
+"I love when you get excited over something small, kaso mahirap ka maging excited e.",
+"I love when you share something you normally wouldn't tell everyone, special din sakin yun.",
+"I love when you notice something that most people would overlook, mapapansin mo talaga.",
+"I love when you randomly bring up something we talked about before, tanda mo pa pala.",
+"I love when you remember a tiny detail I mentioned, akala ko nakalimutan mo na.",
+"I love when you tell me about something you're proud of, gusto ko marinig yung mga wins mo.",
+"I love when you share your opinions even if they're completely different from mine, okay lang kahit disagree tayo.",
+"I love when you tell me something just because you wanted me to know, kahit walang reason.",
+"I love when you start laughing before you've even finished your own joke, nauuna pa tawa mo.",
+"I love when you make a random observation that turns out to be completely true, paano mo napansin yon?",
+"I love when you tell me about something you're looking forward to, gusto ko rin malaman kung ano yun.",
+"I love when you get passionate while explaining your opinion, halatang may point ka talaga.",
+"I love when you get excited enough that your messages become longer, ayan na yung mahahabang chat.",
+"I love when you tell me about something you discovered, parang gusto mo agad ishare.",
+"I love when you suddenly become serious during a silly conversation, ambilis magbago mood e.",
+"I love when you ask questions that make me think, minsan napapaisip talaga ako.",
+"I love when you try something new even though you aren't sure how it'll go, at least tinatry mo.",
+"I love when you get really focused on something you care about, seryoso mode talaga.",
+"I love when you become genuinely happy over something simple, yung genuine happiness mo talaga.",
+"I love your determination when you really want to accomplish something, pag gusto mo talaga ginagawa mo.",
+"I love your willingness to keep trying after something doesn't work, hindi ka agad sumusuko.",
+"I love your patience when something takes longer than expected, kaso ambilis maubos patience e.",
+"I love your effort even when nobody is watching, ginagawa mo pa rin kahit walang nakakakita.",
+"I love your willingness to improve yourself, gusto mo talagang maging better.",
+"I love your courage to speak up when something matters, nagsasalita ka kapag kailangan.",
+"I love when you become proud of yourself after accomplishing something, deserve mo naman maging proud.",
+"I love when you get determined over something that seems small to everyone else, basta importante sayo ginagawa mo.",
+"I love when you surprise yourself with what you can actually do, minsan ikaw mismo di mo akalain.",
+"I love your voice when you're trying not to laugh, wag lang tutulo laway natin bes.",
+"I love your voice when you're excited about something, ramdam sa boses mo.",
+"I love your voice when you're telling a story you really enjoy, parang mas buhay yung kwento.",
+"I love your voice when you get playful, ayan na naman yung tono mo.",
+"I love hearing you explain things in your own way, iba talaga pag ikaw nag-explain.",
+"I love hearing about the things that made you happy that day, gusto ko malaman yung little wins mo.",
+"I love hearing your random observations, minsan wala sa context pero funny.",
+"I love your smile when you realize something funny, biglang lalabas.",
+"I love your smile when you're genuinely happy, iba yung genuine smile mo.",
+"I love your smile when someone makes you laugh unexpectedly, yung biglang smile.",
+"I love your smile when you realize a joke actually worked, proud na proud sa joke HAHAHA.",
+"I love your smile because it can change the feeling of a moment, parang gumagaan agad.",
+"I love seeing you smile without realizing you're doing it, natural na natural.",
+"I love seeing the little moments when your mood suddenly gets better, kitang-kita minsan.",
+"I love seeing you enjoy yourself without worrying about how you look to everyone else, basta nage-enjoy ka lang.",
+"I love seeing you accomplish something you worked hard for, satisfying makita yung result ng effort mo.",
+"I love seeing you become confident after realizing you can handle something, parang 'kaya ko pala' moment.",
+"I love seeing your personality come out when you're comfortable, dun lumalabas yung tunay na ikaw.",
+"I love seeing you get completely absorbed in something you enjoy, nawawala ka na sa mundo HAHAHA.",
+"I love seeing the little things that make you genuinely happy, kahit simple lang.",
+"I love your random humor that comes out of nowhere, ayan a humor na hindi saltik HAHAHAHA.",
+"I love your silly jokes that probably wouldn't make sense to anyone else, na kahit ako 'di ma-gets.",
+"I love your playful teasing when you know I'm going to react, mapang-asar masyado e AHAHAHA.",
+"I love your little jokes that become inside jokes, yung tayo lang nakaka-gets.",
+"I love when you suddenly say something so random that I don't know how to respond, ano ba yan HAHAHA.",
+"I love when you start laughing because someone else is laughing, tawanan yan sila ni kuts.",
+"I love when you remember an old joke and bring it back, akala ko nakalimutan mo na.",
+"I love when your reaction becomes funnier than the thing that caused it, ikaw na yung joke minsan.",
+"I love when you discover something and immediately want to share it, gusto mo agad sabihin sakin.",
+"I love when you change your opinion after learning something new, marunong ka rin mag-adjust.",
+"I love your habit of bringing up things I thought you had forgotten, tanda mo pa pala.",
+"I love your memory for random things that somehow become important later, ang lakas ng memory mo sa random stuff.",
+"I love your confidence when you're talking about something you know well, halatang alam mo talaga.",
+"I love your confidence when you're standing up for what you believe, paninindigan mo talaga.",
+"I love your tiny reactions that most people probably wouldn't notice, pero napapansin ko.",
+"I love all those tiny details that make you recognizable even without saying your name, kabisado kita e.",
+"I love when you give me your honest opinion, kahit minsan di ko gusto marinig HAHAHA.",
+"I love when you tell me what you actually think instead of saying what sounds nice, mas gusto ko yung honest.",
+"I love when you let me know what you're feeling, para alam ko rin kung okay ka.",
+"I love when you tell me about something that made you happy, gusto ko rin malaman.",
+"I love when you tell me about something that annoyed you, kahit rant lang pakinggan kita.",
+"I love when you trust me enough to talk about something personal, malaking bagay sakin yung trust na yun.",
+"I love when you tell me about something you don't usually talk about, appreciate ko yun.",
+"I love your way of treating people with respect, kahit sino pa yan.",
+"I love your willingness to listen to someone else's story, hindi puro ikaw nagsasalita.",
+"I love your consideration when choosing how to say something, iniisip mo rin feelings ng iba.",
+"I love when you get excited about plans, sa sobrang excited ayun 'di natutuloy HAHAHAHA.",
+"I love when you can't hide how happy you are, halata agad sa mukha mo.",
+"I love when you make me want to learn more, dahil sayo curious din ako.",
+"I love your presence in moments I know I'll remember, kasama ka sa memories na yun.",
+"I love when I discover another little thing about you that makes me smile, may bago na naman.",
+"I love when I realize there's still so much more I want to learn about you, marami pa pala.",
+"I love when you give me another memory that I know I'll look back on fondly, dagdag na naman sa memories.",
+"I love when I realize how many little things about you I've come to recognize, kabisado na kita HAHAHA.",
+"I love when another day gives me another reason to appreciate having you in my life, may bagong reason na naman.",
+"I love when I catch myself thinking about how lucky I am to know someone like you, minsan bigla ko lang naiisip.",
+"I love how certain things now remind me of you, pink at hello kitty? si mikay yan matic.",
+"I love your ability to become part of my everyday thoughts, somehow lagi kang sumisingit sa isip ko.",
+"I love how your opinions sometimes pop into my head when I'm deciding something, iniisip ko kung ano sasabihin mo.",
+"I love how knowing you has added little connections to ordinary moments, may mga bagay na ikaw na agad naaalala ko.",
+"I love when you notice a tiny detail and make me notice it too, dahil sayo napapansin ko rin.",
+"I love when you make ordinary moments feel worth paying attention to, parang may meaning kahit simple.",
+"I love your little mannerisms that you probably don't notice, feel ko naulit HAHAHAHA",
+"I love when you laugh so much that you forget what you were saying, nawawala na yung kwento HAHAHA.",
+"I love the way you tell stories because your expressions make them even better, PEAK storytelling menn.",
+"I love when you make someone feel comfortable enough to be themselves, parang safe sila maging sarili nila.",
+"I love when you make someone's bad day a little lighter, kahit simpleng bagay lang.",
+"I love when you notice someone's effort and actually mention it, nakakatuwa na napapansin mo.",
+"I love your ability to make me want to appreciate you more, parang may nadadagdag lagi.",
+"I love your way of becoming more interesting the more I get to know you, habang nakikilala kita mas interesting ka.",
+"I love your little surprises that give me another side of you to discover, may bagong side na naman.",
+"I love your ability to make me curious about what tomorrow might bring, ano na namang mangyayari bukas.",
+"I love your ability to make me grateful for something as simple as knowing you, simple lang pero malaking bagay.",
+"I love your presence in my life because it has given me countless little moments worth remembering, ang daming random memories.",
+"I love when I discover another little thing about you that makes me smile, may bagong dahilan na naman.",
+"I love when you aren't afraid to have a different opinion, okay lang sayo maging iba yung opinion.",
+"I love when you try something even though you're nervous, tinatry mo pa rin kahit kinakabahan.",
+"I love when you stand up for someone who needs support, hindi mo hinahayaan mag-isa.",
+"I love when you recognize that you've improved, deserve mo rin ma-appreciate sarili mo.",
+"I love when you trust yourself enough to make your own decisions, marunong kang pumili para sa sarili mo.",
+"I love your little changes in tone when you're excited, halata agad sa boses.",
+"I love your way of getting distracted in the middle of a conversation, biglang ibang topic na naman.",
+"I love your confidence when you try something unfamiliar, go lang kahit di mo pa alam.",
+"I love when your memory surprises me, like naaalala mo pa yon men?",
+"I love the way you can make a few words feel like they mean so much, minsan simpleng sinabi mo pero tumatatak.",
+"I love when you randomly say something that stays in my mind for the rest of the day, bakit ko pa iniisip yon HAHAHA.",
+"I love how you sometimes make me smile without even realizing you did, di mo alam pero ayan na.",
+"I love when you let your guard down and just act completely like yourself, dun ko mas nakikita yung ikaw.",
+"I love how being able to know you is something I genuinely never want to take for granted, ayoko maging casual lang yung pag-appreciate ko sayo.",
+"I love when you do something so naturally “you” that I can't help but smile, very ikaw talaga.",
+"I love how knowing you has made certain ordinary moments feel more meaningful, may mga simpleng bagay na may connection na sayo.",
+"I love when you make me feel like the conversation could keep going forever, parang ayaw matapos.",
+"I love how there's always another little detail about you that I find worth appreciating, may napapansin pa rin ako.",
+"I love how even your simplest messages can sometimes mean more than you realize, di mo alam yung effect minsan.",
+"I love when you make me forget what I was worried about for a little while, kahit saglit nakakalimot ako.",
+"I love how you have little sides of yourself that only come out in certain moments, may hidden sides ka pa.",
+"I love when you get that look on your face when you're thinking really hard about something, serious mode yan sha.",
+"I love how you can make me care about things simply because they matter to you, dahil importante sayo nagiging importante rin sakin.",
+"I love when you turn an ordinary moment into a memory without even trying, natural lang sayo.",
+"I love how getting to know you feels like discovering another little detail every time, parang may bagong discovery lagi.",
+"I love how you have sides of yourself that I slowly get to discover over time, paunti-unti pero mas nakikilala kita.",
+"I love how simply being yourself gives me another reason to appreciate you, wala kang kailangang gawin.",
+"I love when you get so focused on something that you completely forget everything else around you, focus mode malala.",
+"I love how talking to you never feels exactly the same as the conversation before, laging may bago.",
+"I love how talking to you never feels exactly the same as the conversation before, kahit same person ka pa rin iba yung usapan.",
+"I love how talking to you never feels exactly the same as the conversation before, hindi talaga nauubusan ng random topic.",
+"I love the way you listen because it makes me feel like what I'm saying actually matters to you, parang pinapakinggan mo talaga.",
+"I love the way you remember little things because it shows that you pay attention to things that might seem unimportant to everyone else, pero naaalala mo pa rin.",
+"I love your energy because you have a way of making the atmosphere around you feel more alive, parang may buhay yung paligid kapag energetic ka.",
+"I love your little habits because they're small things you probably don't even notice, but they're part of what makes you you, mga bagay na very ikaw.",
+"I love your voice because there's something comforting about hearing you talk, even when you're just telling me something simple, nakaka-comfort lang talaga.",
+"I love how you make ordinary conversations fun because somehow even the most random topics become interesting kapag ikaw yung kausap.",
+"I love how you can make me smile without trying because sometimes you don't even realize the effect you have on my mood, di mo alam nakakapag-good mood ka.",
+"I love how you don't have to pretend around me because I want you to always feel like you can just be yourself, wag ka nang mag-act act sakin.",
+"nagugutom na'ko😆",
+    "I love you without needing a special occasion.",
+    "I love you without needing a reason.",
+    "I love that I keep learning for you.",
+    "I love that I keep growing for you.",
+    "I love that I keep trying for you.",
+    "I love that you make me better.",
+    "I love your random stories.",
+    "I love your random energy",
+    "I love being yours, yieee WHATTHEFUC HJAHAHAHHAHA.",
+    "I love how you make everything feel peaceful, eme lagi mo nga me ginugulo🤨",
+    "I love, ay naka",
+    "I love that you're my favorite person.",
+    "I love that you're always someone I can talk to.",
+    "I love that you're someone I can always joke with, mahirap lang pag bad mood e.",
+    "I love that you're my favorite person to annoy, peace po✌",
+    "I love that you're the person I want around.",
+    "I love that you're the one I can be completely random with.",
+    "I love that you're my favorite person to share things with.",
+    "I love that you're the first person I want to tell things to.",
+    "I love that you're my number one basher, lagi yan sha",
+    "I love being someone who believes in you.",
+    "I love being someone who supports you.",
+    "I love being someone you can count on.",
+    "I love being someone who sees your potential.",
+    "I love being someone who believes in your abilities.",
+    "I love being someone who wants to see you succeed.",
+    "I love our similarities and differences, venn diagram yarn?",
+    "LOVE, JOY, HOPE",
+    "I love your curiosity",
+    "I love your creativity",
+    "I love you Ms. Journalist",
+    "I love learning what makes you feel better.",
+    "I love learning what makes you feel cared for.",
+    "I love learning all about yourself.",
+    "I love you when you're having a wonderful day.",
+    "I love you when you're having a difficult one.",
+    "I love you on your best days.",
+    "I love you on your ordinary days.",
+    "i love you on the days when you don't feel like yourself.",
+    "I love when you blablabla.",
+    "I love the way you brighten my world, brighten? HAHAHAHAHAHA.",
+    "I love your courage.",
+    "I love your gentleness",
+    "I love your resilience",
+    "I love every layer of you, epidermis, dermis and hypodermis.",
+    "I love every chapter of you, shesh na para bang libro sha.",
+    "I love making you smile.",
+    "I lovemaking you laugh.",
+    "I love making you inis inis po, watdahil HAHAHAHAH.",
+    "I love being trusted by you.",
+    "I love protecting that trust.",
+    "I love every secret you trust me with.",
+    "I love every story you share with me",
+    "I love your authenticity, man feel ko reincarnation ako ni Hamilton ay.",
+    "I love, I love, I love, I love, I love, I loveeee, kumanta siya",
+    "I love the way you make me feel lucky, me pancit canton.",
+    "I love the way that you make me feel grateful",
+    "I love you because you are someone very precious to me.",
+    "I love you because you are worth every effort.",
+    "I love you because you are worth every vivre card.",
+    "I love you because your laughter is very precious to me.",
+    "I love you in quiet moments.",
+    "I love you in silly moments, shesh pahampas nga be/",
+    "I love you in unforgettable moments.",
+    "I love you when we're laughing",
+    "I love how often you cross my mind, tapos ayun 'di na makapag-focus",
+    "I love your presence in my happiest days.",
+    "I love your presence in my hardest days.",
+    "I love you like how you love Hello Kitty.",
+    "I love you like how you love pink.",
+    "I love you like how you love purple.",
+    "I love you like how you love periwinkle.",
+    "I love you like how you love white.",
+    "I love you like how you love light yellow.",
+    "I love you like how you love Buldak.",
+    "I love you like how you love potcor",
+    "I love you like how you love fries.",
+    "I love you like how you love milk tea.",
+    "I love you like how you love squishies.",
+    "I love you like how you love lilies.",
+    "I love you like how you love your curls.",
+    "I love you like how you love taking random selfies.",
+    "I love you like how you love one piece",
+    "I love you like how you love yung dog ng lola mo HAHAHAHAHAHAHA",
+    "AYUN OHH 😉, tinamad na magkagay nakalimutan iba e HWAHHAHHAHAHAHAAHAHAHAH",
+    "I love when I realize how many little things about you I've come to recognize.",
+    "I love when another day gives me another reason to appreciate having you in my life.",
+    "I love when I catch myself thinking about how lucky I am to know someone like you.",
+    "I love that even after 499 reasons, I can still think of more things to appreciate about you.",
+    "I love you because no matter how many reasons I write down, there will always be another little thing about you that makes me fall for you all over again",
+  
+];
+
+
+
+/* =========================================
+   LONG PAPER PAGE SYSTEM
+========================================= */
+
+let longPage = 0;
+
+const pageMessages = [
+
+    {
+        counter:
+            "PAGE 1 OF 5 • REASONS 1–100",
+
+        title:
+            "100 reasons down...",
+
+        message:
+            "400 more to go. 💗" +
+            "<br><br>" +
+            "Marami pa 'to boss"
+    },
+
+    {
+        counter:
+            "PAGE 2 OF 5 • REASONS 101–200",
+
+        title:
+            "200 reasons down...",
+
+        message:
+            "300 more to go. 🎀" +
+            "<br><br>" +
+            "And somehow, I still have so much more I want to say about you."
+    },
+
+    {
+        counter:
+            "PAGE 3 OF 5 • REASONS 201–300",
+
+        title:
+            "300 reasons down...",
+
+        message:
+            "200 more to go. 💕" +
+            "<br><br>" +
+            "Malapit na Mikayy. But I'm not running out of reasons, ata HAHAHA."
+    },
+
+    {
+        counter:
+            "PAGE 4 OF 5 • REASONS 301–400",
+
+        title:
+            "400 reasons down...",
+
+        message:
+            "100 more to go. 💌" +
+            "<br><br>" +
+            "If you've made it this far, I hope you know just how special you are to me."
+    },
+
+    {
+        counter:
+            "PAGE 5 OF 5 • REASONS 401–500",
+
+        title:
+            "500 reasons. ♡",
+
+        message:
+            "And honestly... Kaya pa mag 1000 e." +
+            "<br><br>" +
+            "I could probably sit here and write another 500 reasons, and I'd still find more things to love about you." +
+            "<br><br>" +
+            "Kasi these 500 reasons aren't everything. Ito lang yung 500 little pieces of what makes you so special to me." +
+            "<br><br>" +
+            "500 reasons written down, but countless more left unwritten. ♡"
+    }
+
+];
+
+
+function showLongPage() {
+
+    const container =
+        document.getElementById(
+            "reasonsContainer"
+        );
+
+    const finish =
+        document.getElementById(
+            "finish"
+        );
+
+    const counter =
+        document.getElementById(
+            "pageCounter"
+        );
+
+    counter.innerHTML =
+        pageMessages[longPage].counter;
+
+    container.innerHTML = "";
+
+    const start =
+        longPage * 100;
+
+    const end =
+        start + 100;
+
+    for (
+        let i = start;
+        i < end;
+        i++
+    ) {
+
+        const reason =
+            document.createElement("div");
+
+        reason.className =
+            "reason";
+
+        reason.innerHTML =
+            `${i + 1}. ${reasons[i]}`;
+
+        container.appendChild(reason);
+
+    }
+
+
+    if (longPage < 4) {
+
+        finish.innerHTML = `
+
+            <div class="finish-title">
+                ${pageMessages[longPage].title}
+            </div>
+
+            <div class="finish-text">
+                ${pageMessages[longPage].message}
+            </div>
+
+            <button
+                class="continue-btn"
+                onclick="nextLongPage()"
+            >
+                Keep Reading → 💗
+            </button>
+
+        `;
+
+    }
+
+    else {
+
+        finish.innerHTML = `
+
+            <div class="finish-title">
+                ${pageMessages[longPage].title}
+            </div>
+
+            <div class="finish-text">
+                ${pageMessages[longPage].message}
+            </div>
+
+            <button
+                class="continue-btn"
+                onclick="goToEnvelope()"
+            >
+                Continue to the envelope 💌
+            </button>
+
+        `;
+
+    }
+
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+function nextLongPage() {
+
+    if (longPage < 4) {
+
+        longPage++;
+
+        showLongPage();
+
+    }
+
+}
+
+showLongPage();
+
+
+/* =========================================
+   GO TO ENVELOPE
+========================================= */
+
+function goToEnvelope() {
+
+    document
+        .getElementById("longLetterStage")
+        .classList.add("hide");
+
+    setTimeout(() => {
+
+        document
+            .getElementById("envelopeStage")
+            .classList.add("show");
+
+    }, 600);
+
+}
+
+
+/* =========================================
+   ENVELOPE LETTER PAGES
+========================================= */
+
+let opened = false;
+
+let currentPage = 0;
+
+const pages = [
+
+    {
+        title:
+            "HI MIKAY 💗",
+
+        message:
+            "I made that 500 reasons on why I love you to show how much special you mean to me." +
+            "<br><br>" +
+
+            "I could never put into words everything I love about you, but I hope this is a start of reminding you of how incredibly special you are to me." +
+            "<br><br>" +
+
+            "And even after all those 500 reasons, alam ko na hindi lang doon nagtatapos yun kasi I'll always find another reason to love you, another little thing to appreciate, and another reason to choose you." +
+            "<br><br>" +
+
+            "Every reason, every moment, every word, and every attempt to say and explain it, my heart still says the simplest truth:" +
+            "<br><br>" +
+
+            "<strong>I love you</strong>" +
+            "<br><br>" +
+
+            "I just want you to know na I notice some of the little things about you, and I love all of them po." +
+            "<br><br>" +
+
+            "I know I'm not perfect and I know na I made mistakes, and I'm sorry for that, but I will always try to be better for you, Mikay. "
+    },
+
+    {
+        title:
+            "A Little Message 🎀",
+
+        message:
+                "I wanna thank you, thank you for making me smile and laugh, well kahit sino matatawa pag tumulo laway mo e HAHAHAHA" +
+            "<br><br>" +
+
+            "Kiddings aside, just know that you mean too much to me, I care about you sa paraan na hindi ko rin ma-verbalize. " +
+            "<br><br>" +
+
+            "I wish makikita mo sa perspective ko sarili mo na you are way too beautiful inside and out.♡" +
+            "<br><br>" +
+
+            "I genuinely adore you so muchh, there are no more words that i can use to describe these feelings I have for you." +
+            "<br><br>" +
+
+            "I will be always your biggest supporter and will be here for you anytime. I'll never get tired of believing in you, cheering you on and celebrating every step you take toward your dreams." +
+            "<br><br>" +
+
+            "I want to be there for every achievement, every breakthrough and every moment that makes you proud of yourself." 
+
+    
+    },
+
+    {
+        title:
+            "One More Thing 💌",
+
+        message:
+            "minsan alam kong nag d-doubt ka sa sarili mo, normal lang mapagod at ma-pressure, pero hindi ibig sabihin nun na hindi mo na kaya." +
+            "<br><br>" +
+
+            "I know how much you care about your acads and how much effort you put into everything you do, so I hope you know that you don't have to be perfect to be proud of yourself." +
+            "<br><br>" +
+
+            "May times talaga na mahirap pero alam kong kaya mo bumawi. Ang mahalaga ay important, ay mali, ang importante ay you're trying, you're learning and you're still moving forward." +
+            "<br><br>" +
+
+            "Para sa upcoming DSPC, good luckkk Ms. Journalist! I believe in you and I know you can do it. Whatever happens, I'll still be proud of you for trying and giving it your all." +
+            "<br><br>" +
+
+            "Pag- pray kita para sa laban mo, well kasama ka naman paratisa prayersko so yeah. Actually this letter, dapat se-send ko sayo 'to last time nung bigla kayo naano sa gc niyo. Hindi ko nasend so here nalang po."
+    }
+
+];
+
+
+/* =========================================
+   OPEN ENVELOPE
+========================================= */
+
+function openEnvelope() {
+
+    if (opened)
+        return;
+
+    opened = true;
+
+    // Load the FIRST envelope page
+    document.getElementById("title").innerHTML =
+        pages[0].title;
+
+    document.getElementById("message").innerHTML =
+        pages[0].message;
+
+    document
+        .getElementById("envelopeStage")
+        .classList.add("open");
+
+    document
+        .getElementById("hint")
+        .textContent =
+        "Read the letter and click Next →";
+
+}
+
+
+
+
+/* =========================================
+   NEXT ENVELOPE PAGE
+========================================= */
+
+function nextPage(event) {
+
+    event.stopPropagation();
+
+    const page =
+        document.getElementById("page");
+
+    if (
+        currentPage ===
+        pages.length - 1
+    ) {
+
+        returnLetter();
+
+        return;
+
+    }
+
+    page.classList.add("turning");
+
+    setTimeout(() => {
+
+        currentPage++;
+
+        document
+            .getElementById("title")
+            .innerHTML =
+            pages[currentPage].title;
+
+        document
+            .getElementById("message")
+            .innerHTML =
+            pages[currentPage].message;
+
+        if (
+            currentPage ===
+            pages.length - 1
+        ) {
+
+            document
+                .querySelector(".next-btn")
+                .innerHTML =
+                "Put Back 💌";
+
+        }
+
+        page.classList.remove("turning");
+
+    }, 700);
+
+}
+
+
+/* =========================================
+   PUT LETTER BACK
+========================================= */
+
+function returnLetter() {
+
+    const letter =
+        document.getElementById(
+            "letter"
+        );
+
+    const stage =
+        document.getElementById(
+            "envelopeStage"
+        );
+
+    letter.classList.add(
+        "returning"
+    );
+
+    document
+        .getElementById("hint")
+        .textContent =
+        "Putting the letter away...";
+
+
+    setTimeout(() => {
+
+        stage.classList.remove(
+            "open"
+        );
+
+        letter.classList.remove(
+            "returning"
+        );
+
+        opened = false;
+
+        currentPage = 0;
+
+
+        document
+            .getElementById("title")
+            .innerHTML =
+            pages[0].title;
+
+
+        document
+            .getElementById("message")
+            .innerHTML =
+            pages[0].message;
+
+
+        document
+            .querySelector(".next-btn")
+            .innerHTML =
+            "Next →";
+
+
+        document
+            .getElementById("hint")
+            .textContent =
+            "💗";
+
+
+        setTimeout(() => {
+
+            document
+                .getElementById(
+                    "helloKittyEnding"
+                )
+                .classList.add("show");
+
+        }, 900);
+
+    }, 1000);
+
+}
+
+</script>
+
+</body>
+</html>
